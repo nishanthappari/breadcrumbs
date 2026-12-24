@@ -103,6 +103,7 @@ struct MenuContentView: View {
             }
         }
         .frame(width: Self.width)
+        .fitsWindowHeight()
         .background(Theme.paper)
         // The MenuBarExtra window stays alive while closed; let live leaves stop updating then.
         .tracksWindowVisibility()
